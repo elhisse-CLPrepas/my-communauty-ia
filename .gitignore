@@ -15,3 +15,9 @@ Thumbs.db
 # Optional local build
 node_modules/
 dist/
+
+# Generated deployment archives
+mycomia.zip
+
+# Local assistant / sandbox files
+.sixth/
